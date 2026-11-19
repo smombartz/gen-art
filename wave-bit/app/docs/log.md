@@ -1,5 +1,24 @@
 # Wave-Bit Change Log
 
+## 2026-10-15 - CLAUDE.md split into general CLAUDE.md + PROJECT.md
+
+**Session:** `f8fad04b-426f-4cf7-8c39-ee01d8036b49`
+
+**What Changed:**
+- Moved everything project-specific out of `CLAUDE.md` into a new `PROJECT.md`, verbatim and in its original order: Project Overview, Icon Engine Specification (grid, layer model, background shapes, overlay symbols, combinatorics, generation parameters, rendering, composition heuristics, modification options), Frontend Aesthetics, and Current Project State (File Inventory, Active Features)
+- Replaced `CLAUDE.md` with the shared general template (Documentation, Plans, Verification, Logging Requirements), which imports `PROJECT.md` via `@PROJECT.md`
+- Dropped the old general sections (Documentation, Plans, Logging Requirements); the new template covers them
+
+**Why:**
+- The general working rules are now identical in every project, so they can be updated everywhere by replacing `CLAUDE.md` whole; project-specific content lives in `PROJECT.md`, which wins on conflicts
+
+**Files Modified:**
+- `CLAUDE.md` - Replaced with the general template
+- `PROJECT.md` - Created (project-specific content moved from `CLAUDE.md`)
+- `docs/log.md` - This entry
+
+---
+
 ## 2026-04-08 - Theme system with Signal theme
 
 **What Changed:**

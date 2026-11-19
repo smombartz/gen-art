@@ -1,5 +1,24 @@
 # Change Log
 
+## 2026-10-15 - CLAUDE.md split into general CLAUDE.md + PROJECT.md
+
+**Session:** `f8fad04b-426f-4cf7-8c39-ee01d8036b49`
+
+**What Changed:**
+- New `PROJECT.md` holds the project-specific part of the old `CLAUDE.md`, verbatim and in its original order: Project Overview (with Key Features), Current Project State (File Inventory, Active Features), Design Context
+- The project's own additions to the logging workflow (back up `hexfold.html` to `bkp/` with its last-modified timestamp before every change; always edit the main file directly, never rename or version-number it) moved to a `## Project Rules` section in `PROJECT.md`
+- `CLAUDE.md` replaced with the new general template, which imports `PROJECT.md` (`@PROJECT.md`); its Documentation, Plans, Verification and Logging rules replace the older wording of the same rules
+
+**Why:**
+- General working rules and project context were mixed in one file. With the split, the general rules can be updated in every project by replacing `CLAUDE.md` whole, while project context and rules stay in `PROJECT.md` (which wins where the two disagree)
+
+**Files Modified:**
+- `CLAUDE.md`
+- `PROJECT.md` (new)
+- `docs/log.md`
+
+---
+
 ## 2026-04-16 - Preset tokens in recessed well with hover × delete badge
 
 **What Changed:**
